@@ -1,0 +1,196 @@
+/* BASE */
+
+.hero {
+  position: relative;
+}
+
+.hero__bg {
+  position: absolute;
+  width: 100%;
+}
+
+.hero__layout {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* TEXT */
+
+.hero__logo {
+  font-family: "Wadik";
+  font-size: 92rem;
+}
+
+.hero__heading {
+  font-size: 40rem;
+  margin-top: 186rem;
+  margin-left: 48rem;
+}
+
+.hero__actions {
+  margin-top: 182rem;
+  display: flex;
+  gap: 26rem;
+}
+
+.hero__note {
+  font-size: 24rem;
+  text-align: center;
+  margin-right: 18rem;
+  margin-bottom: -30rem;
+}
+
+/* BUTTONS */
+
+.hero__btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 16rem;
+  padding: 18rem 37rem;
+  border-radius: 100rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-size: 24rem;
+  line-height: 1;
+  isolation: isolate;
+  transition: transform 0.18s ease-out, border-width 0.18s ease-out;
+}
+
+.hero__btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2rem;
+  background: var(--hero-btn-gradient);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: -1;
+  transition: padding 0.25s ease, filter 0.25s ease;
+}
+
+.hero__btn:hover::before {
+  padding: 1rem;
+  filter: brightness(1.15);
+}
+
+.hero__btn:hover {
+  transform: translateY(-2rem);
+}
+
+.hero__btn:active {
+  transform: translateY(0);
+}
+
+.hero__btn:active::before {
+  padding: 3rem;
+}
+
+.hero__btn--primary {
+  --hero-btn-gradient: linear-gradient(
+    90deg,
+    #0003bd 12%,
+    #c81f1c 36%,
+    #d324b9 100%
+  );
+}
+
+.hero__btn--secondary {
+  --hero-btn-gradient: linear-gradient(
+    90deg,
+    #d324b9 0%,
+    #c81f1c 64%,
+    #0003bd 100%
+  );
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .hero {
+    position: relative;
+    height: 100vh;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  .hero__bg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    z-index: 0;
+  }
+  .hero__bg::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0%;
+    background: linear-gradient(
+      to bottom,
+      rgba(5, 5, 9, 0) 0%,
+      rgba(5, 5, 9, 0.25) 40%,
+      rgba(5, 5, 9, 0.6) 75%,
+      #050509 100%
+    );
+    pointer-events: none;
+  }
+  .hero__bg svg [clip-path] {
+    clip-path: none;
+  }
+  .hero__svg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    height: 100vw;
+    transform: translate(-50%, -60%) rotate(-90deg);
+    display: block;
+  }
+  .hero__layout {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin-top: 234rem;
+  }
+  .hero__col--side {
+    display: none;
+  }
+  .hero__col--main {
+    width: 100%;
+  }
+  .hero__logo {
+    font-size: 50rem;
+    text-align: center;
+    width: 100%;
+  }
+  .hero__heading {
+    margin-top: 16rem;
+    font-size: 27rem;
+    text-align: center;
+    margin-left: 0;
+  }
+  .hero__actions {
+    margin-top: 254rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 14rem;
+    padding: 0 33rem;
+  }
+  .hero__btn {
+    gap: 16rem;
+    padding: 11rem 16rem;
+    font-size: 13rem;
+  }
+  .hero__btn-icon {
+    height: 15rem;
+  }
+}

@@ -1,0 +1,438 @@
+.features {
+  margin-top: 65rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.features__media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16rem;
+}
+
+.features__media-img {
+  width: 440rem;
+}
+
+.features__media-wrapper {
+  position: relative;
+  min-width: 520rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+}
+
+.features__media-dsp-bg {
+  position: absolute;
+  z-index: 1;
+  width: 220rem;
+  opacity: 1;
+  bottom: 9%;
+  left: 65%;
+}
+
+.features__media-heart {
+  position: relative;
+  z-index: 2;
+  width: 450rem;
+  animation: heartbeat 1.5s ease-in-out infinite;
+  transform-origin: center center;
+}
+
+.features__content {
+  display: flex;
+  flex-direction: column;
+  gap: 20rem;
+  max-width: 488.96rem;
+}
+
+.features__eyebrow {
+  font-family: "Wadik";
+  font-size: 21rem;
+  font-weight: 400;
+  line-height: 140%;
+  background: linear-gradient(90deg, #dddddd 0%, #777777 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.features__grid {
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 31rem;
+  width: 100%;
+  max-width: 488.96rem;
+}
+
+.fs-small {
+  font-size: 20rem;
+}
+
+.features__card {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 125rem;
+  padding: 8rem 13rem;
+  border-radius: 20rem;
+  border: 1rem solid rgba(255, 255, 255, 0.2);
+  background-color: #050509;
+  cursor: none;
+  overflow: hidden;
+}
+
+.features__card-plus,
+.features__card-text {
+  z-index: 1;
+  color: #ffffff;
+}
+
+.features__card-plus {
+  position: absolute;
+  top: 8rem;
+  left: 13rem;
+  font-size: 28rem;
+  font-weight: 400;
+}
+
+.features__card-text {
+  position: relative;
+  width: 100%;
+  margin-top: 10rem;
+  font-size: 20rem;
+  font-weight: 400;
+  line-height: 90%;
+  text-align: center;
+}
+
+.features__card-blob {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.features__card-spot {
+  pointer-events: none;
+  filter: blur(0.5rem);
+  transition: opacity 0.2s ease;
+}
+
+.features__card:hover .features__card-blob,
+.features__card:hover .features__card-spot {
+  opacity: 1 !important;
+}
+
+.features__card:hover {
+  border-color: transparent;
+  background-image:
+    linear-gradient(#050509, #050509),
+    linear-gradient(90deg, #d123b8 0%, rgba(199, 66, 0, 0.97) 75%, #4e00ea 100%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.features__eyebrow--mobile {
+  display: none;
+}
+
+.features__eyebrow--desktop {
+  display: block;
+}
+
+.features--dsp + .features--dmp {
+  margin-top: 80rem;
+}
+
+.features__eyebrow--right {
+  text-align: right;
+}
+
+.features__media-dsp-bg--dmp {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0%;
+  z-index: 1;
+}
+
+.features__media-heart--dmp {
+  width: 662rem;
+  animation: brainSmoothVibe 1.4s ease-in-out infinite;
+}
+
+/* @keyframes heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(0.9);
+  }
+  55% {
+    transform: scale(1.04);
+  }
+  75% {
+    transform: scale(0.98);
+  }
+}
+
+@keyframes brainSmoothVibe {
+  0% {
+    transform: translate(-5rem, 20rem) rotate(0deg) scale(1);
+  }
+  20% {
+    transform: translate(calc(-5rem + 1.4rem), calc(20rem - 1rem))
+      rotate(0.3deg) scale(1.014);
+  }
+  40% {
+    transform: translate(calc(-5rem + 0.8rem), calc(20rem + 1.2rem))
+      rotate(-0.3deg) scale(1.008);
+  }
+  60% {
+    transform: translate(calc(-5rem - 1.2rem), calc(20rem - 0.6rem))
+      rotate(0.2deg) scale(1.012);
+  }
+  80% {
+    transform: translate(calc(-5rem - 0.6rem), calc(20rem + 0.8rem))
+      rotate(-0.2deg) scale(1.006);
+  }
+  100% {
+    transform: translate(-5rem, 20rem) rotate(0deg) scale(1);
+  }
+} */
+
+.features__card--media-mobile {
+  display: none;
+}
+
+.features__card--media-mobile-dmp {
+  display: none;
+}
+
+.features__media-card-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.features__media-card-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+}
+
+.features__media-card-heart {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.features__media-card-wrapper--dmp {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.features__media-card-bg--dmp {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+}
+
+.features__media-card-brain {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .features.features--dsp,
+  .features.features--dmp {
+    flex-direction: column;
+    align-items: center;
+    gap: 24rem;
+    padding: 0 18rem;
+  }
+
+  .features--dsp .features__eyebrow--mobile,
+  .features--dmp .features__eyebrow--mobile {
+    display: block;
+    text-align: center;
+    width: auto;
+    font-size: 16rem;
+  }
+
+  .features--dsp .features__eyebrow--mobile br,
+  .features--dmp .features__eyebrow--mobile br {
+    display: none;
+  }
+
+  .features--dsp .features__eyebrow--desktop,
+  .features--dmp .features__eyebrow--desktop {
+    display: none;
+  }
+
+  .features--dsp .features__content,
+  .features--dmp .features__content {
+    max-width: none;
+    width: 100%;
+  }
+
+  .features--dsp .features__grid,
+  .features--dmp .features__grid {
+    width: 100%;
+    max-width: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18rem;
+    align-items: stretch;
+  }
+
+  .features--dsp .features__card,
+  .features--dmp .features__card {
+    box-sizing: border-box;
+    min-height: 94rem;
+    height: 100%;
+    border-radius: 18rem;
+    cursor: default;
+  }
+
+  .features--dsp .features__card-plus,
+  .features--dmp .features__card-plus {
+    top: 6rem;
+    left: 10rem;
+    font-size: 22rem;
+  }
+
+  .features--dsp .features__card-text,
+  .features--dmp .features__card-text {
+    margin-top: 16rem;
+    font-size: 16rem;
+    line-height: 110%;
+  }
+
+  .features--dsp .features__media--desktop {
+    display: none;
+  }
+
+  .features--dsp .features__card--media-mobile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    border-radius: 20rem;
+    border: none;
+    background: none;
+    background-image: none;
+    height: 242rem;
+    min-height: 242rem;
+    overflow: visible;
+  }
+
+  .features--dsp .features__media-card-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .features--dsp .features__media-card-bg {
+    display: none;
+  }
+
+  .features--dsp .features__media-card-heart {
+    height: 242rem;
+    width: auto;
+    display: block;
+    animation: heartbeat 1.5s ease-in-out infinite;
+    transform-origin: center center;
+  }
+
+  .features--dmp .features__media--dmp-desktop {
+    display: none;
+  }
+
+  .features--dmp .features__card--media-mobile-dmp {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    border-radius: 20rem;
+    border: none;
+    background: none;
+    background-image: none;
+    height: 220rem;
+    min-height: 220rem;
+    overflow: visible;
+  }
+
+  .features--dmp .features__media-card-wrapper--dmp {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .features--dmp .features__media-card-bg--dmp {
+    display: none;
+  }
+
+  .features--dmp .features__media-card-brain {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    height: 150rem;
+    width: auto;
+    transform-origin: center center;
+    animation: brainMobileVibe 1.6s ease-in-out infinite;
+  }
+/* 
+  @keyframes brainMobileVibe {
+    0% {
+      transform: translate(-50%, -50%) scaleX(-1) scale(1);
+    }
+    25% {
+      transform: translate(-50%, calc(-50% - 4rem)) scaleX(-1) scale(1.02);
+    }
+    50% {
+      transform: translate(calc(-50% + 3rem), -50%) scaleX(-1) scale(1.01);
+    }
+    75% {
+      transform: translate(-50%, calc(-50% + 3rem)) scaleX(-1) scale(1.03);
+    }
+    100% {
+      transform: translate(-50%, -50%) scaleX(-1) scale(1);
+    }
+  } */
+
+  .features__media-card-brain {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scaleX(-1);
+  animation: none;
+}
+
+}

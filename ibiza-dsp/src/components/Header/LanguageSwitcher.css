@@ -1,0 +1,14 @@
+.lang-btn {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;         
+  font-size: 20rem;
+  cursor: pointer;
+  text-transform: lowercase;
+  color: #303030;     
+}
+
+.lang-btn.active {
+  color: #ffffff;
+}

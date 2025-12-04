@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    color: #fff;
+}
+
+html {
+  font-size: calc(100vw / 1440);
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: calc(100vw / 393);
+  }
+}
+
+body {
+  background: #050308;
+  color: #fff;
+}

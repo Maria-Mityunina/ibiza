@@ -1,0 +1,67 @@
+/* ===== ОБЩАЯ ЛОГИКА СЕГМЕНТОВ ===== */
+
+.segment {
+  position: relative;
+  display: flex;
+  box-sizing: border-box;
+  height: 100%;
+
+  width: auto;
+  flex: 0 0 auto; /* по умолчанию не растягиваемся */
+}
+
+.segment__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.segment__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/* ===== МОДИФИКАТОРЫ СЕГМЕНТОВ ===== */
+
+/* NAV-сегмент (лого + меню) */
+.segment--nav {
+  box-sizing: border-box;
+  padding: 0 60rem 0 31rem;
+
+  flex: 1 1 auto; /* занимает всё оставшееся место, может сжиматься */
+  min-width: 0;
+  margin-right: -10rem;
+}
+
+.segment--nav .segment__content {
+  justify-content: space-between;
+}
+
+/* верхний и нижний языковые сегменты */
+.segment--langTop,
+.segment--langBottom {
+  position: relative;
+  width: 81rem;
+  height: 40rem;
+}
+
+.segment--langTop {
+  transform: translateX(8.4rem);
+}
+
+.segment--langBottom {
+  transform: translateX(-8.4rem);
+}
+
+.segment--cta {
+  height: 100%;
+  flex: 0 0 auto;
+}

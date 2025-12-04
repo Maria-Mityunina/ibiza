@@ -1,0 +1,14 @@
+.audience-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 90rem;
+  margin-top: 100rem;
+}
+
+@media (max-width: 768px) {
+  .audience-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40rem;
+    margin-top: 60rem;
+  }
+}

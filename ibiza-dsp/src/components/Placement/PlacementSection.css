@@ -1,0 +1,209 @@
+.placement {
+  position: relative;
+  min-height: 320vh;
+}
+
+.placement__sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.placement__inner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.placement__head {
+  text-align: center;
+}
+
+.placement__eyebrow {
+  font-family: "Onder";
+  font-size: 36rem;
+  text-transform: uppercase;
+}
+
+.placement__layout {
+  margin-top: 50rem;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 270rem) minmax(0, 1fr) minmax(0, 270rem);
+  align-items: flex-start;
+  width: 100%;
+}
+
+.placement__center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+}
+
+.placement__text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.placement__format {
+  font-size: 48rem;
+  text-transform: lowercase;
+}
+
+.placement__descr {
+  margin-top: 10rem;
+  font-size: 15rem;
+  max-width: 313rem;
+}
+
+.placement__visual {
+  margin-top: 40rem;
+  height: 471rem;
+}
+
+.placement__phones {
+  position: absolute;
+  top: 180rem;
+  left: -100rem;
+  width: calc(100% + 200rem);
+  height: 471rem;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.placement__phone-frame {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 415rem;
+  margin-left: -207.5rem;
+  height: auto;
+  transform-origin: top center;
+  will-change: transform;
+}
+
+.placement__phone-img {
+  width: 100%;
+  height: 800rem;
+  object-fit: cover;
+  display: block;
+}
+
+.placement__metric {
+  margin-top: 56rem;
+  padding: 32rem 0;
+  border-radius: 20rem;
+  border: 1rem solid #787878;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10rem;
+}
+
+.placement__metric-label,
+.placement__metric-value {
+  font-family: "Onder";
+  font-size: 18rem;
+}
+
+.placement__metric-value {
+  background: linear-gradient(90deg, #ff4bca 0%, #ffaf3a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .placement {
+    min-height: 260vh;
+  }
+
+  .placement__sticky {
+    align-items: flex-start;
+  }
+
+  .placement__inner {
+    padding-top: 64rem;
+  }
+
+  .placement__eyebrow {
+    font-size: 16rem;
+  }
+
+  .placement__layout {
+    margin-top: 26rem;
+    padding: 0 18rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 22rem;
+    align-items: center;
+  }
+
+  .placement__center {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .placement__format {
+    font-size: 32rem;
+  }
+
+  .placement__descr {
+    margin-top: 15rem;
+    font-size: 13rem;
+    max-width: 294rem;
+  }
+
+  .placement__visual {
+    margin-top: 0;
+    height: 0;
+  }
+
+  .placement__metric {
+    margin-top: 16rem;
+    padding: 32rem 12rem;
+    border-radius: 16rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .placement__metric--left {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .placement__metric--right {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .placement__metric-label,
+  .placement__metric-value {
+    font-size: 10rem;
+  }
+
+  .placement__phones {
+    top: 230rem;
+    left: 0;
+    width: 100%;
+    height: 400rem;
+    z-index: 1;
+  }
+
+  .placement__phone-frame {
+    width: 320rem;
+    margin-left: -160rem;
+  }
+
+  .placement__phone-img {
+    height: 620rem;
+  }
+}

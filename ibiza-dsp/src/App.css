@@ -1,0 +1,16 @@
+.app {
+  padding: 56rem 100rem;
+  display: flex;
+  flex-direction: column;
+  gap: 150rem;
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 0rem;
+    display: flex;
+    flex-direction: column;
+    gap: 60rem;
+    width: 100%;
+  }
+}

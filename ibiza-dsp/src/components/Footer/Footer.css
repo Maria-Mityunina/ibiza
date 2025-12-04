@@ -1,0 +1,124 @@
+.footer {
+  position: relative;
+}
+
+.footer__container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+/* левая колонка */
+.footer__left {
+  display: flex;
+  flex-direction: column;
+  gap: 41rem;
+  max-width: 366rem;
+}
+
+.footer__logo {
+  height: 37rem;
+}
+
+/* контакты */
+.footer__contacts {
+  font-size: 12rem;
+  line-height: 175%;
+}
+
+.footer__contact-link {
+  text-decoration: none;
+}
+
+/* соцсети */
+.footer__socials {
+  display: flex;
+  align-items: center;
+  gap: 26rem;
+}
+
+.footer__social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28rem;
+  height: 28rem;
+}
+
+.footer__social-icon {
+  width: 100%;
+}
+
+/* правая колонка */
+.footer__right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 42rem;
+}
+
+/* мелкий текст справа под кнопкой */
+.footer__meta-line {
+  text-align: right;
+  font-size: 10rem;
+  line-height: 175%;
+  color: #909090;
+}
+
+/* подвал снизу по центру */
+.footer__bottom {
+  margin-top: 40rem;
+  text-align: center;
+  font-size: 10rem;
+  color: #909090;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    margin-bottom: 12rem;
+  }
+  .footer__container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40rem;
+    padding: 0 24rem;
+  }
+
+  .footer__left {
+    max-width: none;
+    width: 100%;
+    gap: 20rem;
+  }
+
+  .footer__socials {
+    margin-top: 10rem;
+  }
+
+  .footer__right {
+    width: 100%;
+    align-items: center;
+    gap: 27rem;
+    margin-top: 24rem;
+  }
+
+  .footer__cta {
+    width: 100%;
+    padding: 16rem 100rem;
+    font-size: 20rem;
+    align-self: center;
+    justify-content: center;
+  }
+
+  .footer__meta {
+    width: 100%;
+  }
+
+  .footer__meta-line {
+    text-align: center;
+  }
+
+  .footer__bottom {
+    margin-top: 30rem;
+  }
+}

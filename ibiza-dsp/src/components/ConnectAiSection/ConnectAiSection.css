@@ -1,0 +1,36 @@
+.connect-ai {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 80rem 0;
+}
+
+.connect-ai__title {
+  font-family: "Onder";
+  font-size: 20rem;
+  line-height: 270%;
+
+}
+
+@media (max-width: 768px) {
+  .connect-ai {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24rem;
+    margin: 60rem 0;
+    text-align: center;
+  }
+
+  .connect-ai__title {
+    font-size: 10rem;
+    line-height: auto;
+  }
+
+  .connect-ai__btn {
+    width: 100%;
+    max-width: 328rem; 
+    padding: 9rem 105rem !important;
+    justify-content: center;
+  }
+}

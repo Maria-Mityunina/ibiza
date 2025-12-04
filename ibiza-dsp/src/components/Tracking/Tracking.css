@@ -1,0 +1,146 @@
+.tracking {
+  display: flex;
+  flex-direction: column;
+  gap: 62rem;
+}
+
+/* шапка */
+
+.tracking__head {
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+}
+
+.tracking__title,
+.tracking__subtitle {
+  font-family: "Onder";
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.tracking__title {
+  font-size: 32rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #ff3563;
+}
+
+.tracking__subtitle {
+  font-size: 20rem;
+}
+
+/* логотипы */
+
+.tracking__logos {
+  display: flex;
+  justify-content: space-between;
+  padding: 82rem;
+}
+
+.tracking__logo--appsflyer {
+  height: 94rem;
+}
+
+.tracking__logo--adjust {
+  height: 60rem;
+}
+
+.tracking__logo--appmetrica {
+  height: 58rem;
+}
+
+.tracking__logo--mytracker {
+  height: 110rem;
+}
+
+.tracking__column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tracking__column--left {
+  gap: 82rem;
+}
+
+.tracking__column--right {
+  gap: 44rem;
+}
+
+.tracking__item {
+  display: flex;
+  align-items: center;
+}
+
+.tracking__logo {
+  display: block;
+  width: auto;
+  filter: drop-shadow(0 0 8rem rgba(0, 0, 0, 0.4));
+  opacity: 0;
+  transform: translateY(14rem);
+  transition: opacity 0.85s ease-out, transform 0.85s ease-out;
+}
+
+.tracking--visible .tracking__logo {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.tracking__column:nth-child(1) .tracking__logo {
+  transition-delay: 0.2s;
+}
+
+.tracking__column:nth-child(2) .tracking__logo {
+  transition-delay: 0.35s;
+}
+
+/* мобилка */
+
+@media (max-width: 768px) {
+  .tracking {
+    gap: 59rem;
+  }
+
+  .tracking__head {
+    align-items: center;
+    text-align: center;
+  }
+
+  .tracking__title {
+    font-size: 16rem;
+  }
+
+  .tracking__subtitle {
+    font-size: 10rem;
+  }
+
+  .tracking__logos {
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    gap: 50rem;
+  }
+
+  .tracking__column {
+    flex-direction: column;
+    align-items: center;
+    gap: 50rem;
+  }
+
+  .tracking__logo--appsflyer {
+    height: 47rem;
+  }
+
+  .tracking__logo--adjust {
+    height: 32rem;
+  }
+
+  .tracking__logo--appmetrica {
+    height: 31rem;
+  }
+
+  .tracking__logo--mytracker {
+    height: 60rem;
+  }
+}

@@ -1,0 +1,46 @@
+.gbtn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24rem 151rem;
+  border-radius: 15rem;
+  border: 5rem solid transparent;
+
+  background:
+    linear-gradient(#050509, #050509) padding-box,
+    linear-gradient(
+      90deg,
+      #C35F00 0%,
+      #830003 24%,
+      #48123B 65%,
+      #11124A 100%
+    ) border-box;
+
+  font-size: 22rem;
+  font-weight: 400;
+  color: #fff;
+
+  cursor: pointer;
+  white-space: nowrap;
+
+  transition:
+    transform 0.18s ease-out,
+    border-width 0.18s ease-out;
+}
+
+.gbtn:hover {
+  transform: translateY(-2rem);
+  border-width: 3rem; 
+}
+
+.gbtn:active {
+  transform: translateY(0);
+  border-width: 2rem; 
+}
+
+.gbtn__label {
+  position: relative;
+  z-index: 1;
+}
